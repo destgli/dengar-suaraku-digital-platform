@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forum Komunitas - Dengar Suaraku</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#bbd0ff",
+                    "on-surface-variant": "#424752",
+                    "surface-dim": "#d9dadb",
+                    "secondary-fixed-dim": "#ffb961",
+                    "on-tertiary-fixed": "#00210c",
+                    "on-secondary-fixed": "#2b1700",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#663e00",
+                    "primary-fixed-dim": "#acc7ff",
+                    "on-secondary-container": "#694000",
+                    "surface-container": "#edeeef",
+                    "outline": "#727784",
+                    "primary-container": "#0056b3",
+                    "surface-variant": "#e1e3e4",
+                    "tertiary": "#004c24",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#acc7ff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-container": "#6be893",
+                    "surface-container-low": "#f3f4f5",
+                    "on-background": "#191c1d",
+                    "surface-container-highest": "#e1e3e4",
+                    "on-error-container": "#93000a",
+                    "secondary": "#865300",
+                    "inverse-on-surface": "#f0f1f2",
+                    "primary": "#003f87",
+                    "surface": "#f8f9fa",
+                    "error-container": "#ffdad6",
+                    "background": "#f8f9fa",
+                    "tertiary-fixed-dim": "#61de8a",
+                    "on-surface": "#191c1d",
+                    "surface-bright": "#f8f9fa",
+                    "outline-variant": "#c2c6d4",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#006733",
+                    "inverse-surface": "#2e3132",
+                    "secondary-fixed": "#ffddb9",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed": "#d7e2ff",
+                    "on-primary-fixed": "#001a40",
+                    "on-tertiary-fixed-variant": "#005228",
+                    "secondary-container": "#fea520",
+                    "surface-container-high": "#e7e8e9",
+                    "on-primary-fixed-variant": "#004491",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#115cb9",
+                    "tertiary-fixed": "#7efba4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "screen-margin": "20px",
+                    "touch-target-min": "48px",
+                    "stack-md": "16px",
+                    "stack-lg": "24px",
+                    "stack-sm": "8px",
+                    "stack-xl": "40px",
+                    "inline-gutter": "16px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Atkinson Hyperlegible Next"],
+                    "body-lg": ["Atkinson Hyperlegible Next"],
+                    "interactive": ["Atkinson Hyperlegible Next"],
+                    "headline-lg": ["Atkinson Hyperlegible Next"],
+                    "display": ["Atkinson Hyperlegible Next"],
+                    "headline-md": ["Atkinson Hyperlegible Next"],
+                    "label-lg": ["Atkinson Hyperlegible Next"],
+                    "body-md": ["Atkinson Hyperlegible Next"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "700"}],
+                    "body-lg": ["20px", {"lineHeight": "1.6", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                    "interactive": ["18px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "0.01em", "fontWeight": "700"}],
+                    "display": ["40px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "800"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "700"}],
+                    "label-lg": ["16px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .focus-ring:focus-visible {
+            outline: 3px solid #fea520 !important;
+            outline-offset: 2px !important;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen font-body-md">
+<!-- Skip to Content for Accessibility -->
+<a class="sr-only focus:not-sr-only bg-secondary text-on-secondary p-4 absolute z-[100]" href="#main-content">Skip to main content</a>
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky bg-surface border-b-2 border-outline-variant z-40">
+<div class="flex items-center justify-between px-screen-margin h-touch-target-min w-full">
+<div class="flex items-center gap-4">
+<button aria-label="Kembali" class="material-symbols-outlined text-primary p-2 focus-ring">arrow_back</button>
+<h1 class="font-display text-headline-md text-primary">Forum Komunitas</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary focus-ring" tabindex="0">
+<img alt="Profile" data-alt="A professional headshot of a friendly student with a warm smile, captured in high-key lighting that emphasizes a bright and welcoming atmosphere. The background is a soft-focus library setting, maintaining a professional yet accessible aesthetic consistent with a modern educational platform. The color palette is clean, featuring soft whites and neutral tones with a focus on human connection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKsULhCPMHCA4a-C_sLT2umPMotH1mpmtk3MerFsVOn6-K4-7czXQ3-i_91sNtmUYu55v9yMQ__gT34GzC1Sq675KAwa0Lf3nJ0MacEs_irGCXP2TvxzU2IbfibDEJ5vhjZxY2bUTeALAdbbGcGTXZqz4RWZprg7jos2LF6XFvNrorSU3zn3LIKGA0AqPF98MDm-OnxgDmLGH6-DZuGdV2C-r5lscsTcSA1h4jgs0AJ9Jl2Eu6Qx7zPD65EbXwoOOaebH0e3QmpBky"/>
+</div>
+</div>
+</header>
+<main class="pb-32" id="main-content">
+<!-- Category Tabs -->
+<nav class="bg-surface sticky top-[48px] z-30 px-screen-margin py-stack-sm overflow-x-auto hide-scrollbar flex gap-inline-gutter border-b border-outline-variant">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg focus-ring">Tips Kuliah</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-variant transition-colors focus-ring">Advokasi</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg hover:bg-surface-variant transition-colors focus-ring">Cerita Inspiratif</button>
+</nav>
+<!-- Voice Search / Action Bar -->
+<section class="px-screen-margin mt-stack-md">
+<div class="bg-primary-container text-on-primary-container p-stack-md rounded-xl flex items-center justify-between border-2 border-primary">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">mic</span>
+<div>
+<p class="font-headline-md text-headline-md-mobile leading-tight">Cari dengan Suara</p>
+<p class="font-label-lg text-label-lg opacity-90">Klik mic untuk mulai mencari</p>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-interactive text-interactive focus-ring">Mulai</button>
+</div>
+</section>
+<!-- Forum List -->
+<section class="px-screen-margin mt-stack-lg space-y-stack-md">
+<!-- Thread 1 -->
+<article class="bg-surface p-stack-md rounded-xl border-2 border-outline-variant hover:border-primary transition-all cursor-pointer group focus-ring" tabindex="0">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full font-label-lg text-label-lg">Tips Kuliah</span>
+<span class="text-on-surface-variant font-label-lg text-label-lg">2 jam yang lalu</span>
+</div>
+<h2 class="font-headline-md text-headline-md-mobile mb-2 group-hover:text-primary">Cara Mengatur Jadwal Kuliah untuk Tunanetra</h2>
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+<span class="font-label-lg text-label-lg">Budi Santoso</span>
+</div>
+<div class="flex items-center justify-between border-t pt-4 border-outline-variant">
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary">forum</span>
+<span class="font-label-lg text-label-lg">24 Balasan</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-error">favorite</span>
+<span class="font-label-lg text-label-lg">12</span>
+</div>
+</div>
+<div class="flex gap-2">
+<button aria-label="Dengarkan judul" class="flex items-center gap-1 text-primary focus-ring p-1">
+<span class="material-symbols-outlined">volume_up</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Thread 2 (Voice Message Preview) -->
+<article class="bg-surface-container-low p-stack-md rounded-xl border-2 border-outline-variant focus-ring" tabindex="0">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full font-label-lg text-label-lg">Cerita Inspiratif</span>
+<span class="text-on-surface-variant font-label-lg text-label-lg">5 jam yang lalu</span>
+</div>
+<h2 class="font-headline-md text-headline-md-mobile mb-2">Pengalaman Magang Pertama Saya</h2>
+<div class="bg-white p-3 rounded-lg border border-outline-variant flex items-center gap-3 mb-4">
+<button class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center focus-ring">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<div class="flex-1">
+<div class="h-2 bg-surface-variant rounded-full w-full overflow-hidden">
+<div class="h-full bg-primary w-1/3"></div>
+</div>
+<div class="flex justify-between mt-1">
+<span class="text-xs text-on-surface-variant">0:45 / 2:10</span>
+<button class="text-primary font-label-lg text-label-lg underline">Lihat Teks</button>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+<span class="font-label-lg text-label-lg">Siti Aminah</span>
+</div>
+<div class="flex items-center gap-4 border-t pt-4 border-outline-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary">forum</span>
+<span class="font-label-lg text-label-lg">8 Balasan</span>
+</div>
+</div>
+</article>
+<!-- Thread 3 -->
+<article class="bg-surface p-stack-md rounded-xl border-2 border-outline-variant hover:border-primary transition-all focus-ring" tabindex="0">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-surface-container-highest text-on-surface-variant px-3 py-1 rounded-full font-label-lg text-label-lg">Advokasi</span>
+<span class="text-on-surface-variant font-label-lg text-label-lg">Kemarin</span>
+</div>
+<h2 class="font-headline-md text-headline-md-mobile mb-2">Aksesibilitas Lift di Gedung C Masih Bermasalah</h2>
+<div class="flex items-center gap-2 mb-4">
+<div class="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+<span class="font-label-lg text-label-lg">Anwar Hakim</span>
+</div>
+<div class="flex items-center gap-4 border-t pt-4 border-outline-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-primary">forum</span>
+<span class="font-label-lg text-label-lg">42 Balasan</span>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- Floating Action Button (FAB) - "Mulai Bicara / Tulis" -->
+<div class="fixed bottom-24 right-screen-margin z-50">
+<button class="h-[72px] px-6 rounded-full bg-secondary text-on-secondary shadow-lg flex items-center gap-3 transition-transform active:scale-95 focus-ring border-2 border-white" id="main-fab">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">add_comment</span>
+<span class="font-interactive text-interactive">Mulai Bicara / Tulis</span>
+</button>
+</div>
+<!-- Recording Overlay (Hidden by default) -->
+<div class="fixed inset-0 bg-black/80 z-[60] hidden flex-col items-center justify-center p-screen-margin text-center" id="recording-overlay">
+<div class="w-48 h-48 rounded-full border-8 border-secondary-container flex items-center justify-center relative mb-stack-xl">
+<div class="absolute inset-0 rounded-full bg-secondary/30 animate-ping"></div>
+<span class="material-symbols-outlined text-[80px] text-white">mic</span>
+</div>
+<h2 class="text-white font-headline-lg text-headline-lg-mobile mb-4">Mendengarkan...</h2>
+<p class="text-white/80 font-body-lg text-body-lg mb-stack-xl">Suara Anda sedang diubah menjadi teks secara langsung.</p>
+<div class="w-full bg-white/10 p-stack-md rounded-xl border border-white/20 min-h-[100px] mb-stack-xl">
+<p class="text-white font-body-md text-body-md italic" id="live-transcript">"Saya ingin bertanya tentang cara akses perpustakaan..."</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-error text-white px-8 py-4 rounded-full font-interactive text-interactive focus-ring" onclick="closeRecording()">Batal</button>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-full font-interactive text-interactive focus-ring" onclick="closeRecording()">Selesai</button>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-surface border-t-2 border-outline-variant flex justify-around items-center px-4 py-2 h-20 rounded-t-full shadow-[0_-4px_12px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 min-h-[56px] focus-ring" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-lg text-[12px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 min-h-[56px] focus-ring" href="#">
+<span class="material-symbols-outlined">school</span>
+<span class="font-label-lg text-[12px]">Beasiswa</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full p-2 min-h-[64px] min-w-[64px] focus-ring shadow-sm" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">forum</span>
+<span class="font-label-lg text-[12px]">Forum</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 min-h-[56px] focus-ring" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="font-label-lg text-[12px]">Peta</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 min-h-[56px] focus-ring" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-lg text-[12px]">Teman</span>
+</a>
+</nav>
+<script>
+        const fab = document.getElementById('main-fab');
+        const overlay = document.getElementById('recording-overlay');
+        const transcript = document.getElementById('live-transcript');
+
+        fab.addEventListener('click', () => {
+            overlay.classList.remove('hidden');
+            overlay.classList.add('flex');
+            
+            // Mock transcript animation
+            const texts = [
+                "Saya ingin bertanya...",
+                "Saya ingin bertanya tentang cara...",
+                "Saya ingin bertanya tentang cara akses perpustakaan...",
+                "Saya ingin bertanya tentang cara akses perpustakaan pusat untuk pengguna kursi roda."
+            ];
+            let i = 0;
+            const interval = setInterval(() => {
+                if (i < texts.length) {
+                    transcript.innerText = `"${texts[i]}"`;
+                    i++;
+                } else {
+                    clearInterval(interval);
+                }
+            }, 800);
+        });
+
+        function closeRecording() {
+            overlay.classList.add('hidden');
+            overlay.classList.remove('flex');
+        }
+
+        // Voice button interaction
+        document.querySelectorAll('[aria-label="Dengarkan judul"]').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                const icon = btn.querySelector('.material-symbols-outlined');
+                icon.innerText = 'pause';
+                icon.classList.add('animate-pulse');
+                
+                setTimeout(() => {
+                    icon.innerText = 'volume_up';
+                    icon.classList.remove('animate-pulse');
+                }, 3000);
+            });
+        });
+    </script>
+</body></html>
